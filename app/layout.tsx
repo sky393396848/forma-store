@@ -16,6 +16,10 @@ export const metadata: Metadata = {
   title: "FORMA — Objects worth owning.",
   description:
     "We design and manufacture precision objects for people who care about the details.",
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon.svg',
+  },
 };
 
 export default function RootLayout({
