@@ -10,9 +10,9 @@ export const products: Product[] = [
       'Arc Pro is built for the relentless. Crafted from aerospace-grade aluminum with a matte finish that resists fingerprints and time. Every edge, every curve — intentional.',
     badge: 'New',
     images: [
-      'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=800&q=80',
-      'https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&q=80',
-      'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80',
+      '/images/products/arc-pro-1.jpg',
+      '/images/products/arc-pro-2.jpg',
+      '/images/products/arc-pro-3.jpg',
     ],
     specs: [
       { label: 'Material', value: 'Aerospace-grade aluminum' },
@@ -47,8 +47,8 @@ export const products: Product[] = [
       "The Void Case wraps your device in military-grade protection while maintaining a profile so slim you forget it's there. Available in three colorways.",
     badge: 'Bestseller',
     images: [
-      'https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?w=800&q=80',
-      'https://images.unsplash.com/photo-1556656793-08538906a9f8?w=800&q=80',
+      '/images/products/void-case-1.jpg',
+      '/images/products/void-case-2.jpg',
     ],
     specs: [
       { label: 'Material', value: 'Polycarbonate + TPU' },
@@ -83,8 +83,8 @@ export const products: Product[] = [
       'Lumen Desk delivers tunable white light from 2700K to 6500K with zero flicker. Designed for creators, engineers, and anyone who spends serious time at a desk.',
     badge: 'Limited',
     images: [
-      'https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80',
-      'https://images.unsplash.com/photo-1513506003901-1e6a35f0c4e8?w=800&q=80',
+      '/images/products/lumen-desk-1.jpg',
+      '/images/products/lumen-desk-2.jpg',
     ],
     specs: [
       { label: 'Color Temperature', value: '2700K – 6500K' },

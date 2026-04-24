@@ -7,17 +7,17 @@ export const brand = {
     {
       heading: 'Built to last.',
       body: 'We refuse to make things that break. Every product is engineered to outlast trends, outlast upgrades, and outlast the competition.',
-      image: 'https://images.unsplash.com/photo-1565814329452-e1efa11c5b89?w=800&q=80',
+      image: '/images/manifesto/manifesto-1.jpg',
     },
     {
       heading: 'Less, but better.',
       body: 'We ship one product when we could ship ten. The discipline to say no is what makes the things we say yes to worth having.',
-      image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+      image: '/images/manifesto/manifesto-2.jpg',
     },
     {
       heading: 'Honest materials.',
       body: 'Aluminum that shows its grain. Steel that develops a patina. We use real materials because real materials age with dignity.',
-      image: 'https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80',
+      image: '/images/manifesto/manifesto-3.jpg',
     },
   ],
   nav: [
